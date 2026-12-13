@@ -1,312 +1,76 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Yuuki | Engineer Portfolio (RPG)</title>
-  <meta name="description" content="RPG風のエンジニアポートフォリオ。ASP.NET Core × React / TypeScript を中心に実装力を可視化。" />
-
-  <link rel="stylesheet" href="./style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f1e">
+  <title>悠貴 | Yuuki — Web Engineer Portfolio</title>
+  <meta name="description" content="C#・ASP.NET Core MVCで業務システムを開発する悠貴のポートフォリオ。学習アプリBrainForgeのデモと、CoreFusion・LifeOSの実装を紹介します。">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
-
-<body>
-  <!-- 背景装飾 -->
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-vignette" aria-hidden="true"></div>
-
-  <header class="topbar">
-    <div class="container topbar__inner">
-      <div class="brand">
-        <div class="brand__badge">Lv</div>
-        <div class="brand__text">
-          <div class="brand__name">YUUKI</div>
-          <div class="brand__role">Full-stack Candidate / System Dev</div>
-        </div>
-      </div>
-
-      <nav class="nav">
-        <a href="#status">STATUS</a>
-        <a href="#skills">SKILLS</a>
-        <a href="#quests">QUESTS</a>
-        <a href="#projects">PROJECTS</a>
-        <a href="#contact">CONTACT</a>
-      </nav>
+<body id="top">
+<header>
+  <div class="wrap row">
+    <a class="brand" href="#top"><svg viewBox="0 0 18 16" aria-hidden="true"><path fill="currentColor" d="M0 2h4v3h3v3h4V5h3V2h4v5h-3v3h-4v6H7v-6H3V7H0zM7 0h4v4H7z"/></svg>YUUKI</a>
+    <nav aria-label="メイン"><a href="#projects">制作物</a><a href="#skills">スキル</a><a href="#quests">学習テーマ</a></nav>
+    <a class="github" href="https://github.com/Yuuki6152">GitHub ↗</a>
+  </div>
+</header>
+<main class="wrap">
+  <section id="status">
+    <div class="intro">
+      <div class="label">WEB ENGINEER PORTFOLIO</div>
+      <h1>Yuuki<span>.</span></h1>
+      <p>悠貴です。C# と ASP.NET Core MVC で業務システムを開発しています。要件の整理から画面・データベースの設計、実装、テスト、運用保守までを経験しました。</p>
+      <a class="cta" href="#projects">制作物を見る <span aria-hidden="true">↓</span></a>
     </div>
-  </header>
+    <img src="valley.svg" width="600" height="400" alt="">
+  </section>
 
-  <main class="container">
-    <!-- HERO -->
-    <section class="panel hero">
-      <div class="hero__left">
-        <div class="title">
-          <h1 class="title__main">ENGINEER PORTFOLIO</h1>
-          <p class="title__sub">RPG UI / Engineer Style</p>
-        </div>
+  <section id="projects">
+    <h2>制作物 <small>PROJECTS</small></h2>
+    <div class="cards">
+      <article>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 4h6v1h2v1h2V5h2V4h6v12h-6v1h-2v1H9v-1H7v-1H1zm2 2v8h4v1h2V8H7V6zm14 0h-4v2h-2v7h2v-1h4z" fill-rule="evenodd"/></svg>
+        <h3>BrainForge</h3>
+        <b>オフライン対応の学習アプリ</b>
+        <p>短い時間でも続けられるよう、教材と進捗を端末に保存。通信が途切れても前回の続きから学べます。手順を見ながら解く段階から、ヒントなしの挑戦まで選べます。</p>
+        <div class="tags"><span>PWA</span><span>IndexedDB</span></div>
+        <a href="https://brainforge-3gp.pages.dev/">アプリを試す ↗</a>
+      </article>
+      <article>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 1h12v5h-2V3H3v8h3v2H1zM7 7h12v12H7zm2 2v8h8V9z" fill-rule="evenodd"/></svg>
+        <h3>CoreFusion</h3>
+        <b>MVC と React の統合テンプレート</b>
+        <p>既存の MVC 画面に React を段階的に導入するための構成です。Vite のビルド結果を wwwroot に配置し、タスクの登録・更新・削除を扱う Web API を用意しました。</p>
+        <div class="tags"><span>ASP.NET Core</span><span>React</span><span>Vite</span></div>
+        <a href="https://github.com/Yuuki6152/CoreFusion/blob/main/CoreFusion/Controllers/TodoItemsController.cs">API の実装を見る ↗</a>
+      </article>
+      <article>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 1h16v18H2zm2 2v14h12V3zm2 2h8v2H6zm0 4h8v2H6zm0 4h5v2H6z" fill-rule="evenodd"/></svg>
+        <h3>LifeOS</h3>
+        <b>投稿・商品閲覧の試作アプリ</b>
+        <p>投稿の作成や、商品一覧から詳細を開く流れを MVC で試作しました。投稿フォームの値をモデルに受け取り、指定された ID の投稿が見つからない場合は 404 を返します。</p>
+        <div class="tags"><span>C#</span><span>ASP.NET Core MVC</span></div>
+        <a href="https://github.com/Yuuki6152/LifeOS/blob/main/LifeOS/Controllers/PostController.cs">投稿処理を見る ↗</a>
+      </article>
+    </div>
+  </section>
 
-        <div class="identity">
-          <div class="identity__name">悠貴（Yuuki）</div>
-          <div class="identity__meta">
-            <span class="chip">ASP.NET Core MVC</span>
-            <span class="chip">React</span>
-            <span class="chip">TypeScript</span>
-            <span class="chip">SQL Server</span>
-          </div>
-          <p class="identity__desc">
-            業務系フルスタック志向。Web開発を軸に「設計 → 実装 → 公開」まで自走できる技術者を目指しています。
-            学習は “作って理解する” を重視し、成果物で可視化します。
-          </p>
-        </div>
-
-        <div class="hero__cta">
-          <a class="btn" href="#projects">▶ 実績を見る</a>
-          <a class="btn btn--ghost" href="https://github.com/Yuuki6152" target="_blank" rel="noreferrer">GitHub</a>
-        </div>
-      </div>
-
-      <div class="hero__right">
-        <!-- RPG ステータスパネル -->
-        <div class="panel panel--inner" id="status">
-          <div class="panel__head">
-            <div class="panel__title">STATUS</div>
-            <div class="panel__tag">Build: Portfolio v1</div>
-          </div>
-
-          <div class="status">
-            <div class="status__row">
-              <div class="status__label">CLASS</div>
-              <div class="status__value">System Dev / Web Engineer</div>
-            </div>
-
-            <div class="status__row">
-              <div class="status__label">MAIN STACK</div>
-              <div class="status__value">ASP.NET Core + React</div>
-            </div>
-
-            <div class="status__row">
-              <div class="status__label">FOCUS</div>
-              <div class="status__value">CRUD / Auth / UI / DB</div>
-            </div>
-
-            <!-- “数値”は後から自由に変えてOK（RPG感のための演出） -->
-            <div class="bars">
-              <div class="bar">
-                <div class="bar__top">
-                  <span>HP（体力）</span><span>70</span>
-                </div>
-                <div class="bar__meter"><div class="bar__fill" style="width:70%"></div></div>
-              </div>
-
-              <div class="bar">
-                <div class="bar__top">
-                  <span>MP（集中）</span><span>55</span>
-                </div>
-                <div class="bar__meter"><div class="bar__fill" style="width:55%"></div></div>
-              </div>
-
-              <div class="bar">
-                <div class="bar__top">
-                  <span>ATK（実装力）</span><span>60</span>
-                </div>
-                <div class="bar__meter"><div class="bar__fill" style="width:60%"></div></div>
-              </div>
-
-              <div class="bar">
-                <div class="bar__top">
-                  <span>DEF（品質/保守）</span><span>45</span>
-                </div>
-                <div class="bar__meter"><div class="bar__fill" style="width:45%"></div></div>
-              </div>
-
-              <div class="bar">
-                <div class="bar__top">
-                  <span>INT（設計/理解）</span><span>50</span>
-                </div>
-                <div class="bar__meter"><div class="bar__fill" style="width:50%"></div></div>
-              </div>
-            </div>
-
-            <div class="status__note">
-              <span class="mono">TIP:</span> 数値は「今の自分の感覚」でOK。面接では伸びしろの説明材料になります。
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="panel" id="skills">
-      <div class="panel__head">
-        <div class="panel__title">SKILLS</div>
-        <div class="panel__tag">Engineer Loadout</div>
-      </div>
-
-      <div class="grid-2">
-        <div class="panel panel--inner">
-          <div class="minihead">Core</div>
-          <div class="pillbox">
-            <span class="pill">ASP.NET Core MVC</span>
-            <span class="pill">C#</span>
-            <span class="pill">React</span>
-            <span class="pill">TypeScript</span>
-            <span class="pill">SQL Server</span>
-          </div>
-        </div>
-
-        <div class="panel panel--inner">
-          <div class="minihead">Tools / Ops</div>
-          <div class="pillbox">
-            <span class="pill">Git / GitHub</span>
-            <span class="pill">Docker（学習・検証）</span>
-            <span class="pill">REST / HTTP</span>
-            <span class="pill">Auth（Cookie/JWT学習）</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- QUESTS -->
-    <section class="panel" id="quests">
-      <div class="panel__head">
-        <div class="panel__title">QUESTS</div>
-        <div class="panel__tag">Next Missions</div>
-      </div>
-
-      <div class="questlist">
-        <div class="quest">
-          <div class="quest__badge">MAIN</div>
-          <div class="quest__body">
-            <div class="quest__title">React基礎〜Hooksの定着（作って覚える）</div>
-            <div class="quest__desc mono">useState / props / component設計 / 작은CRUD</div>
-          </div>
-        </div>
-
-        <div class="quest">
-          <div class="quest__badge quest__badge--sub">SUB</div>
-          <div class="quest__body">
-            <div class="quest__title">ASP.NET Core MVC：認証・画面遷移・DB設計を強化</div>
-            <div class="quest__desc mono">Cookie Auth / CRUD / SQL / validation</div>
-          </div>
-        </div>
-
-        <div class="quest">
-          <div class="quest__badge quest__badge--sub">SUB</div>
-          <div class="quest__body">
-            <div class="quest__title">転職保険：成果物を3つに増やす（小さく完成）</div>
-            <div class="quest__desc mono">“完成品”を積むのが最強の保険</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="panel" id="projects">
-      <div class="panel__head">
-        <div class="panel__title">PROJECTS</div>
-        <div class="panel__tag">Showcase</div>
-      </div>
-
-      <div class="projects">
-        <!-- ✅ 追加しやすい：この「project-card」をコピペして増やすだけ -->
-        <article class="project-card">
-          <div class="project-card__top">
-            <div class="project-card__title">予約管理システム</div>
-            <div class="project-card__tags">
-              <span class="tag">ASP.NET Core MVC</span>
-              <span class="tag">SQL Server</span>
-              <span class="tag">Auth</span>
-            </div>
-          </div>
-
-          <p class="project-card__desc">
-            カレンダー予約・ログイン・動的メニューを含む業務系アプリを想定した構成。
-            予約登録で表示が変わるUIを実装。
-          </p>
-
-          <div class="project-card__meta">
-            <div class="meta">
-              <div class="meta__k">Highlight</div>
-              <div class="meta__v">UI状態管理 / DB連携 / 認証</div>
-            </div>
-            <div class="meta">
-              <div class="meta__k">Role</div>
-              <div class="meta__v">個人開発（設計〜実装）</div>
-            </div>
-          </div>
-
-          <div class="project-card__links">
-            <!-- 自分のリポジトリURLに置き換え -->
-            <a class="link" href="#" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="link link--ghost" href="#" target="_blank" rel="noreferrer">Demo</a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-card__top">
-            <div class="project-card__title">ポートフォリオ管理アプリ</div>
-            <div class="project-card__tags">
-              <span class="tag">ASP.NET Core</span>
-              <span class="tag">React</span>
-              <span class="tag">GitHub</span>
-            </div>
-          </div>
-
-          <p class="project-card__desc">
-            Gitで作成した個人開発の実績を一覧化し、見どころ・URLを管理するWebアプリ構想。
-            「実績を増やすほど価値が積み上がる」設計を目指す。
-          </p>
-
-          <div class="project-card__meta">
-            <div class="meta">
-              <div class="meta__k">Highlight</div>
-              <div class="meta__v">CRUD / 画面設計 / 追加しやすさ</div>
-            </div>
-            <div class="meta">
-              <div class="meta__k">Status</div>
-              <div class="meta__v">Design / Build</div>
-            </div>
-          </div>
-
-          <div class="project-card__links">
-            <a class="link" href="#" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="link link--ghost" href="#" target="_blank" rel="noreferrer">Spec</a>
-          </div>
-        </article>
-
-        <!-- ▼ ここに project-card をコピペして増やしていく -->
-      </div>
-
-      <div class="hint">
-        <div class="hint__title">How to add a new project</div>
-        <div class="hint__desc mono">
-          PROJECTS内の <span class="mono">project-card</span> を丸ごとコピー → タイトル/説明/タグ/リンクを更新。
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="panel" id="contact">
-      <div class="panel__head">
-        <div class="panel__title">CONTACT</div>
-        <div class="panel__tag">Links</div>
-      </div>
-
-      <div class="contact">
-        <a class="contact__item" href="https://github.com/Yuuki6152" target="_blank" rel="noreferrer">
-          <span class="contact__k">GitHub</span>
-          <span class="contact__v mono">@Yuuki6152</span>
-        </a>
-
-        <!-- 必要なら追加 -->
-        <!--
-        <a class="contact__item" href="https://qiita.com/xxxxx" target="_blank" rel="noreferrer">
-          <span class="contact__k">Qiita</span>
-          <span class="contact__v mono">@xxxxx</span>
-        </a>
-        -->
-      </div>
-
-      <div class="footer mono">© 2026 Yuuki — RPG Portfolio</div>
-    </section>
-  </main>
+  <section id="skills">
+    <h2>スキル <small>SKILLS</small></h2>
+    <dl>
+      <dt>業務システム開発</dt><dd>申請・承認の流れを整理し、C# と ASP.NET Core MVC で入力画面や承認処理を実装。</dd>
+      <dt>データベース設計</dt><dd>申請内容と承認履歴を分けてテーブルを設計し、SQL で関連するデータを取得。</dd>
+      <dt>個人開発・検証</dt><dd>React と Web API の連携や、オフライン環境での学習記録の保存・復元を検証。</dd>
+    </dl>
+  </section>
+  <section id="quests">
+    <h2>学習テーマ <small>QUESTS</small></h2>
+    <h3>IoT デバイスと Web をつなぐ</h3>
+    <p>次の目標は、センサーの計測値を Web 画面で確認できる仕組みを作ること。通信が途切れたときに、最後の計測時刻と現在の接続状態をどう伝えるかにも取り組みます。</p>
+  </section>
+</main>
+<footer class="wrap row" id="contact"><a href="https://github.com/Yuuki6152">GitHub / @Yuuki6152 ↗</a><a href="#top">ページ上部へ ↑</a></footer>
 </body>
 </html>
