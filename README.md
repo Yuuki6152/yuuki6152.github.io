@@ -2,4 +2,4 @@
 
 [公開サイト](https://yuuki6152.github.io/)
 
-制作物とスキルは index.html、レイアウトは style.css、トップの風景は valley.svg で管理しています。ビルドは不要です。
+index.html にプロフィール、作品、操作可能な風景の SVG を収録。valley.svg は元の静止画です。style.css で配色と動き、motion.js で時間帯の切替と停止操作を制御します。ビルドは不要です。
